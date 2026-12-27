@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Polityka prywatności – Mallow Sort</title>
+<meta name="description" content="Jakie dane zapisuje gra Mallow Sort, po co i jak długo.">
+<link rel="icon" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<a href="./"><img src="../img/logo.webp" width="720" height="326" alt="Mallow Sort – Strona główna"></a>
+<div class="lang"><a href="../privacy.html" lang="en" hreflang="en">English</a><span aria-current="true" lang="pl">Polski</span></div>
+</header>
+<main>
+<h1>Polityka prywatności</h1>
+<p class="meta">Gra Mallow Sort · Stan na 27 grudnia 2026</p>
+<div class="draft">
+<p><strong>To wersja robocza.</strong> Gra jest w testach. Polityka opisuje, jak działa dziś, a rzeczy jeszcze niegotowe są oznaczone jako planowane. Przed wydaniem gry tekst zostanie sprawdzony i uzupełniony.</p>
+</div>
+
+<h2>Najkrócej</h2>
+<ul>
+<li>Nie podajesz imienia, adresu e‑mail ani hasła.</li>
+<li>Postęp gry jest w Twoim telefonie, a jego kopia także na serwerze.</li>
+<li>W rankingu inni widzą wylosowaną nazwę, awatar i punkty.</li>
+<li>Za zakupy płacisz w sklepie z aplikacjami. Nie dostajemy danych Twojej karty.</li>
+<li>W obecnej wersji testowej nie ma prawdziwych reklam ani analityki.</li>
+</ul>
+
+<h2>Kto odpowiada za dane</h2>
+<p>Administratorem danych jest Anna Piekarz. W każdej sprawie dotyczącej danych napisz na adres <a class="mail" href="mailto:mallowsort@gmail.com">mallowsort@gmail.com</a>.</p>
+<!-- ADRES ADMINISTRATORA: do uzupełnienia. Nie wpisuj go tutaj przed decyzją: repozytorium jest publiczne, więc komentarz też jest widoczny. -->
+
+<h2>Co gra zapisuje w telefonie</h2>
+<p>Zapis gry zawiera: poziom, monety, życia i zapas pomocy, ulepszenia Piankarni, punkty tygodnia, wylosowaną nazwę i awatar, ustawienia, rozpoczętą planszę oraz listę Twoich zakupów w grze. Osobno gra pamięta ostatnią tabelę rankingu, godzinę potrzebną do liczenia czasu z pakietów i zakupy, które czekają na wysłanie.</p>
+<p>Żeby postęp przetrwał ponowną instalację, gra trzyma też kopie zapisu poza sobą:</p>
+<ul>
+<li><strong>iPhone:</strong> w Twoim iCloud, jeśli jest włączony, i w pęku kluczy (Keychain) tego telefonu.</li>
+<li><strong>Android (wersja w przygotowaniu):</strong> w usłudze Google Block Store. Mieści ona tylko mały zapis. Do kopii w chmurze Google trafia on tylko wtedy, gdy telefon może go w pełni zaszyfrować.</li>
+</ul>
+<p>Te kopie <strong>zostają po odinstalowaniu gry</strong>. Nie mamy do nich dostępu.</p>
+
+<h2>Anonimowe konto</h2>
+<p>Po ukończeniu poziomu 5 albo przed pierwszym zakupem gra sama zakłada anonimowe konto w usłudze Firebase firmy Google. Konto ma losowy identyfikator oraz datę założenia i ostatniego logowania. Google przetwarza przy tym adres IP oraz informację o urządzeniu i aplikacji, żeby chronić logowanie przed nadużyciami.</p>
+<p>Gra tworzy też losowy <strong>klucz odzyskiwania</strong>, dzięki któremu konto wraca po ponownej instalacji. Leży tam, gdzie kopie zapisu: w iCloud i Keychain albo w Block Store. Na serwerze zapisany jest tylko jego skrót, z którego nie da się odczytać klucza.</p>
+<p>Żeby nikt nie zgadywał kluczy, serwer liczy próby odzyskania konta. Zapisuje wtedy skrót adresu IP i liczbę prób.</p>
+
+<h2>Kopia zapisu na serwerze</h2>
+<p>Gdy masz konto, gra wysyła na serwer kopię zapisu opisanego wyżej, z datą. Służy tylko do przywrócenia postępu.</p>
+
+<h2>Ranking</h2>
+<p>Od założenia konta gra wysyła numer najwyższego ukończonego poziomu, daty ukończonych codziennych plansz, wylosowaną nazwę i awatar. Punkty zbierasz po odblokowaniu rankingu, od poziomu 16. Serwer zapisuje punkty, tygodnie, miejsca, nagrody i Twój rekord.</p>
+<p>Gracze z Twojej grupy, najwyżej 30 osób, widzą <strong>nazwę, awatar, punkty i miejsce</strong>. Nazwy nie wpisujesz: powstaje z gotowych słów i liczby. Nikt nie widzi identyfikatora konta.</p>
+
+<h2>Zakupy</h2>
+<p>Płatność obsługuje Apple. Nie dostajemy numeru karty, imienia ani adresu z rachunku. Sprawdzamy podpis Apple i prowadzimy <strong>rejestr zakupów</strong>. Zawiera on: numer transakcji, produkt, jego rodzaj i liczbę sztuk, cenę, walutę, kraj sklepu, datę zakupu i ewentualnego zwrotu, datę wpisu oraz identyfikatory kont, do których zakup należy.</p>
+<p>Dzięki rejestrowi zakup dolicza się raz i można go odzyskać. O zakupach i zwrotach informuje nas też samo Apple.</p>
+<div class="plan"><p><strong>Planowane:</strong> zakupy na Androidzie obsłuży Google Play. Opiszemy je tu, gdy będą gotowe.</p></div>
+
+<h2>Ochrona przed nadużyciami</h2>
+<p>Firebase App Check sprawdza, czy z serwerem łączy się prawdziwa gra. Telefon potwierdza to przez App Attest firmy Apple albo Play Integrity firmy Google. Dane potwierdzenia trafiają do tych firm, a App Check ich nie przechowuje.</p>
+<p>Serwer prowadzi też dzienniki techniczne. Mogą zawierać adres IP, czas zapytania i informacje o błędach, a przy odrzuconym zakupie także identyfikator konta.</p>
+
+<h2 id="planned">Planowane: Gry Google Play, reklamy i analityka</h2>
+<div class="plan">
+<p><strong>Tego nie ma jeszcze w grze.</strong> Ta część to szkic. Potwierdzimy ją, gdy te funkcje powstaną, a przed wydaniem gry będzie tu dokładny opis.</p>
+<ul>
+<li><strong>Gry Google Play:</strong> na Androidzie konto gry będzie można połączyć z profilem Gier Google Play, żeby łatwiej je odzyskać.</li>
+<li><strong>Reklamy:</strong> planujemy Google AdMob. Może on używać identyfikatora reklamowego, adresu IP oraz danych o urządzeniu i obejrzanych reklamach.</li>
+<li><strong>Zgody:</strong> tam, gdzie jest to wymagane, gra najpierw zapyta o zgodę w formularzu Google, a na iPhonie także w systemowym pytaniu Apple o śledzenie. Odmowa nie ograniczy gry. Zgodę będzie można zmienić w ustawieniach.</li>
+<li><strong>Analityka i raporty o awariach:</strong> planujemy je po to, by poprawiać grę. Bez zgody nic nie zostanie wysłane.</li>
+</ul>
+</div>
+
+<h2>Kto przetwarza dane</h2>
+<ul>
+<li><strong>Google</strong> dostarcza konto, bazę danych i serwer (Firebase). Kopia zapisu, ranking i rejestr zakupów są w Unii Europejskiej, w Belgii. Usługa logowania działa <strong>tylko w Stanach Zjednoczonych</strong>. Zasady przekazywania danych określają <a href="https://firebase.google.com/terms/data-processing-terms">warunki przetwarzania danych Firebase</a>. Więcej: <a href="https://firebase.google.com/support/privacy">prywatność w Firebase</a>.</li>
+<li><strong>Apple</strong> obsługuje App Store, płatności, iCloud i App Attest według <a href="https://www.apple.com/legal/privacy/">własnej polityki prywatności</a>.</li>
+</ul>
+<p>Nie sprzedajemy danych.</p>
+
+<h2>Dlaczego wolno nam to robić</h2>
+<ul>
+<li><strong>Konto, kopia zapisu, ranking i zakupy:</strong> są potrzebne, żeby gra działała tak, jak ją opisujemy (art. 6 ust. 1 lit. b RODO).</li>
+<li><strong>Ochrona serwera i rankingu oraz odpowiedzi na wiadomości:</strong> to nasz uzasadniony interes (art. 6 ust. 1 lit. f RODO).</li>
+<li><strong>Dane o zakupach wymagane przepisami:</strong> obowiązek prawny (art. 6 ust. 1 lit. c RODO), jeśli taki obowiązek nas dotyczy.</li>
+</ul>
+
+<h2 id="retention">Jak długo trzymamy dane</h2>
+<dl>
+<dt>Konto, kopia zapisu, skrót klucza, licznik i rekord w rankingu</dt>
+<dd>Do usunięcia konta. Nieużywane konta nie znikają dziś same.</dd>
+<dt>Tabele rankingu</dt>
+<dd>61 dni od końca tygodnia, potem baza usuwa je automatycznie.</dd>
+<dt>Twoja lista tygodni w rankingu</dt>
+<dd>75 dni od końca tygodnia. Starsze wpisy znikają, gdy gra znów połączy się z rankingiem.</dd>
+<dt>Rejestr zakupów</dt>
+<dd>Dziś bez ustalonego końca. Okres podamy tu przed wydaniem gry.</dd>
+<dt>Próby odzyskania konta</dt>
+<dd>Wygasają po 24 godzinach, potem baza usuwa je automatycznie.</dd>
+<dt>Dzienniki techniczne serwera</dt>
+<dd>Do 30 dni.</dd>
+<dt>Dane logowania w Google</dt>
+<dd>Według Google adresy IP są przechowywane przez kilka tygodni, a pozostałe dane usuniętego konta znikają z systemów i kopii zapasowych w ciągu 180 dni.</dd>
+<dt>Wiadomości e‑mail</dt>
+<dd>Tak długo, jak są potrzebne do załatwienia sprawy i wykazania, że ją załatwiliśmy.</dd>
+</dl>
+<p>Co znika, a co zostaje po usunięciu konta, opisuje strona <a href="delete-account.html">Usuwanie konta i danych</a>.</p>
+
+<h2>Twoje prawa</h2>
+<p>Możesz poprosić o dostęp do danych, ich poprawienie, usunięcie, ograniczenie przetwarzania i przeniesienie oraz sprzeciwić się ich przetwarzaniu. Napisz na <a class="mail" href="mailto:mallowsort@gmail.com">mallowsort@gmail.com</a>.</p>
+<p>Konta są anonimowe, więc na podstawie samej wiadomości nie wiemy, które należy do Ciebie. Możemy poprosić o informację, która to potwierdzi. Nie prosimy o dokumenty tożsamości.</p>
+<p>Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych albo do urzędu w swoim kraju.</p>
+
+<h2>Dzieci</h2>
+<p>Gra nie jest kierowana do dzieci.</p>
+
+<h2>Ta strona i e‑mail</h2>
+<p>Strona nie używa ciasteczek, śledzenia ani zewnętrznych skryptów. Udostępnia ją GitHub Pages, a GitHub zapisuje adresy IP odwiedzających ze względów bezpieczeństwa (<a href="https://docs.github.com/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">opis GitHuba</a>).</p>
+<p>Gdy do nas piszesz, widzimy Twój adres e‑mail i treść wiadomości. Naszą skrzynkę obsługuje Gmail firmy Google.</p>
+
+<h2>Zmiany</h2>
+<p>Gdy gra zacznie robić coś nowego z danymi, zmienimy ten tekst i datę na górze.</p>
+</main>
+<footer>
+<nav>
+<a href="./">Strona główna</a>
+<a href="support.html">Pomoc</a>
+<a href="delete-account.html">Usuwanie konta i danych</a>
+</nav>
+<p>Mallow Sort · Anna Piekarz</p>
+</footer>
+</body>
+</html>
